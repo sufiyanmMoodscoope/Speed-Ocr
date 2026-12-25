@@ -4,21 +4,14 @@
 
 ### AI-Powered Vehicle Speed Estimation, ANPR & Traffic Enforcement Platform
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-ocrspeed.demo.moodscope.in-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ocrspeed.demo.moodscope.in/)
-[![Computer Vision](https://img.shields.io/badge/Computer%20Vision-YOLOv8%20%2B%20OCR-111F68?style=for-the-badge)](https://ocrspeed.demo.moodscope.in/)
-[![Real-Time](https://img.shields.io/badge/Streaming-Multi--Camera%20Live-0D9488?style=for-the-badge)](https://ocrspeed.demo.moodscope.in/)
+![Computer Vision](https://img.shields.io/badge/Computer%20Vision-YOLOv8%20%2B%20OCR-111F68?style=for-the-badge)
+![Real-Time](https://img.shields.io/badge/Streaming-Multi--Camera%20Live-0D9488?style=for-the-badge)
 
 <br />
 
 <img src="docs/media/dashboard.png" alt="Speed OCR Enforcement Console Dashboard" width="100%" />
 
-<br />
-
-**[Try the Live Demo](https://ocrspeed.demo.moodscope.in/)** &nbsp;·&nbsp; **[Watch Detection Clip](https://ocrspeed.demo.moodscope.in/api/media/videos/af1348c2-9884-4499-a1e1-6447e84f6ee5.mp4)**
-
 </div>
-
-> **Demo Access** — Open [`ocrspeed.demo.moodscope.in`](https://ocrspeed.demo.moodscope.in/) and click **Use Demo Creds** to explore the live console.
 
 ---
 
@@ -38,7 +31,7 @@ Real annotated output from the pipeline showing the configured monitoring zone, 
 
 <img src="docs/media/detection-demo.gif" alt="Live Speed OCR detection video showing vehicle tracking, ROI zone, and speed gates" width="100%" />
 
-<sub><strong>Auto-playing live preview</strong> · <a href="https://ocrspeed.demo.moodscope.in/api/media/videos/af1348c2-9884-4499-a1e1-6447e84f6ee5.mp4">Open full-HD MP4</a></sub>
+<sub><strong>Auto-playing preview</strong> · <a href="docs/media/detection-demo.mp4">Full MP4 clip</a></sub>
 
 </div>
 
@@ -79,9 +72,3 @@ Each vehicle crossing automatically logs a full snapshot, a cropped license plat
 ## Tech Stack
 
 `YOLOv8` · `OpenCV` · `Keras OCR` · `Python` · `FastAPI` · `Redis` · `PostgreSQL` · `React` · `WebSockets`
-
----
-
-<div align="center">
-  <sub>Live Demo: <a href="https://ocrspeed.demo.moodscope.in/">ocrspeed.demo.moodscope.in</a></sub>
-</div>
