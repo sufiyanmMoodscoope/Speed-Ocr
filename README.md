@@ -36,13 +36,9 @@ Real annotated output from the pipeline showing the configured monitoring zone, 
 
 <div align="center">
 
-<video src="docs/media/detection-demo.mp4" poster="docs/media/detection-demo-poster.png" width="100%" controls muted loop playsinline>
-  <a href="https://ocrspeed.demo.moodscope.in/api/media/videos/af1348c2-9884-4499-a1e1-6447e84f6ee5.mp4">
-    <img src="docs/media/detection-demo-poster.png" alt="Click to watch live Speed OCR detection video" width="100%" />
-  </a>
-</video>
+<img src="docs/media/detection-demo.gif" alt="Live Speed OCR detection video showing vehicle tracking, ROI zone, and speed gates" width="100%" />
 
-<sub><strong>Click the preview or <a href="https://ocrspeed.demo.moodscope.in/api/media/videos/af1348c2-9884-4499-a1e1-6447e84f6ee5.mp4">watch the full detection clip</a></strong></sub>
+<sub><strong>Auto-playing live preview</strong> · <a href="https://ocrspeed.demo.moodscope.in/api/media/videos/af1348c2-9884-4499-a1e1-6447e84f6ee5.mp4">Open full-HD MP4</a></sub>
 
 </div>
 
